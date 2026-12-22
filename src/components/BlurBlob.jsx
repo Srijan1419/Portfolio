@@ -1,5 +1,4 @@
 // components/BlurBlob.jsx
-import React from 'react';
 
 const BlurBlob = ({ position, size }) => {
   // Destructure position and size with default values

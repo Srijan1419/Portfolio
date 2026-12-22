@@ -1,4 +1,3 @@
-import React from "react";
 import { experiences } from "../../constants"; // Import your data
 
 const Experience = () => {
@@ -39,14 +38,6 @@ const Experience = () => {
             >
               {/* Flex container for image and text */}
               <div className="flex items-center space-x-6">
-                {/* Company Logo/Image */}
-                <div className="w-16 h-16 bg-white rounded-md overflow-hidden">
-                  <img
-                    src={experience.img}
-                    alt={experience.company}
-                    className="w-full h-full object-cover"
-                  />
-                </div>
 
                 {/* Role, Company Name, and Date */}
                 <div className="flex flex-col justify-between">
