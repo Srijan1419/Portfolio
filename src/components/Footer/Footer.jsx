@@ -53,7 +53,7 @@ const Footer = () => {
 
         {/* Copyright Text */}
         <p className="text-sm text-gray-400 mt-6">
-          © 2025 Srijan Singh. All rights reserved.
+          © {new Date().getFullYear()} Srijan Singh.
         </p>
       </div>
     </footer>
