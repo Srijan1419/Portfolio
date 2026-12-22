@@ -1,4 +1,3 @@
-import React from 'react';
 import ReactTypingEffect from 'react-typing-effect';
 import Tilt from 'react-parallax-tilt';
 import profileImage from '../../assets/profile2.jpg';
@@ -25,10 +24,9 @@ const About = () => {
             <span className="text-white">I am a </span>
             <ReactTypingEffect
               text={[
-                'Aspiring Software Engineer',
-                'Full-Stack Developer',
-                'Data & Cloud Enthusiast',
-                'IT Student',
+                'Business Analyst',
+                'Project Manager',
+                'Implementation & Product Support',
               ]}
               speed={100}
               eraseSpeed={50}
@@ -41,11 +39,11 @@ const About = () => {
           </h3>
           {/* About Me Paragraph */}
           <p className="text-base sm:text-lg md:text-lg text-gray-400 mb-10 mt-8 leading-relaxed">
-            I am Srijan Singh, an aspiring Software Engineer and IT student with 
-            experience in full-stack development, data analytics, and cybersecurity. 
-            I am skilled in Java, web development, and cloud technologies, with 
-            certifications in Oracle AI/ML and Cloud Foundations. I am passionate 
-            about building scalable applications and continuously learning new technologies.
+            B.Tech IT graduate (2026) based in Bengaluru. I turn messy business
+            requirements and data into working tools. I have worked as a business
+            analyst and project manager with US e-commerce clients. Open to
+            implementation, business analyst, product support and entry-level
+            engineering roles. Available immediately.
           </p>
           {/* Resume Button */}
           <a
@@ -64,7 +62,7 @@ const About = () => {
           {/* Social Links */}
           <div className="flex justify-center md:justify-start space-x-6 mt-8">
             <a
-              href="https://linkedin.com/in/your-profile"  // Replace with your LinkedIn
+              href="https://www.linkedin.com/in/srijan-singh-ss1419"
               target="_blank"
               rel="noopener noreferrer"
               className="text-gray-400 hover:text-[#8245ec] transition duration-300 text-2xl"
@@ -73,7 +71,7 @@ const About = () => {
               🔗
             </a>
             <a
-              href="https://github.com/srijan1419"  // Your GitHub
+              href="https://github.com/Srijan1419"
               target="_blank"
               rel="noopener noreferrer"
               className="text-gray-400 hover:text-[#8245ec] transition duration-300 text-2xl"
@@ -82,7 +80,7 @@ const About = () => {
               🐈
             </a>
             <a
-              href="mailto:your.email@example.com"  // Replace with your email
+              href="mailto:srijan1419@gmail.com"
               className="text-gray-400 hover:text-[#8245ec] transition duration-300 text-2xl"
               title="Email"
             >

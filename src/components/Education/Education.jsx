@@ -1,5 +1,4 @@
-import React from "react";
-import { education } from "../../constants"; // Import the education data
+import { education, certifications } from "../../constants"; // Import the education data
 
 const Education = () => {
   return (
@@ -38,14 +37,6 @@ const Education = () => {
             >
               {/* Flex container for image and text */}
               <div className="flex items-center space-x-6">
-                {/* School Logo/Image */}
-                <div className="w-24 h-16 bg-white rounded-md overflow-hidden">
-                  <img
-                    src={edu.img}
-                    alt={edu.school}
-                    className="w-full h-full object-cover"
-                  />
-                </div>
 
                 {/* Degree, School Name, and Date */}
                 <div className="flex flex-col justify-between">
@@ -66,6 +57,12 @@ const Education = () => {
               <p className="mt-4 text-gray-400">{edu.desc}</p>
             </div>
           </div>
+        ))}
+      </div>
+    <div className="mt-8 text-center text-gray-400">
+        <h3 className="text-xl font-semibold text-white mb-2">Certifications</h3>
+        {certifications.map((c) => (
+          <p key={c}>{c}</p>
         ))}
       </div>
     </section>

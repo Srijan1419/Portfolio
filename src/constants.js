@@ -1,55 +1,20 @@
-// Skills Section Logo's
+// Skills Section Logos
 import htmlLogo from './assets/tech_logo/html.png';
 import cssLogo from './assets/tech_logo/css.png';
-import sassLogo from './assets/tech_logo/sass.png';
 import javascriptLogo from './assets/tech_logo/javascript.png';
 import reactjsLogo from './assets/tech_logo/reactjs.png';
-import angularLogo from './assets/tech_logo/angular.png';
-import reduxLogo from './assets/tech_logo/redux.png';
-import nextjsLogo from './assets/tech_logo/nextjs.png';
 import tailwindcssLogo from './assets/tech_logo/tailwindcss.png';
-import gsapLogo from './assets/tech_logo/gsap.png';
-import materialuiLogo from './assets/tech_logo/materialui.png';
 import bootstrapLogo from './assets/tech_logo/bootstrap.png';
-import springbootLogo from './assets/tech_logo/springboot.png';
-import nodejsLogo from './assets/tech_logo/nodejs.png';
-import expressjsLogo from './assets/tech_logo/express.png';
 import mysqlLogo from './assets/tech_logo/mysql.png';
-import mongodbLogo from './assets/tech_logo/mongodb.png';
-import firebaseLogo from './assets/tech_logo/firebase.png';
 import cLogo from './assets/tech_logo/c.png';
 import cppLogo from './assets/tech_logo/cpp.png';
 import javaLogo from './assets/tech_logo/java.png';
 import pythonLogo from './assets/tech_logo/python.png';
-import typescriptLogo from './assets/tech_logo/typescript.png';
 import gitLogo from './assets/tech_logo/git.png';
 import githubLogo from './assets/tech_logo/github.png';
 import vscodeLogo from './assets/tech_logo/vscode.png';
 import postmanLogo from './assets/tech_logo/postman.png';
-import mcLogo from './assets/tech_logo/mc.png';
 import figmaLogo from './assets/tech_logo/figma.png';
-import netlifyLogo from './assets/tech_logo/netlify.png';
-import vercelLogo from './assets/tech_logo/vercel.png';
-import postgreLogo from './assets/tech_logo/postgre.png';
-import csharpLogo from './assets/tech_logo/csharp.png';
-
-// Experience Section Logo's
-import webverseLogo from './assets/company_logo/webverse_logo.png';
-import agcLogo from './assets/company_logo/agc_logo.png';
-import newtonschoolLogo from './assets/company_logo/newtonschool_logo.png';
-
-// Education Section Logo's
-import glaLogo from './assets/education_logo/gla_logo.png';
-import bsaLogo from './assets/education_logo/bsa_logo.png';
-import vpsLogo from './assets/education_logo/vps_logo.png';
-
-// Project Section Logo's
-import githubdetLogo from './assets/work_logo/github_det.png';
-import csprepLogo from './assets/work_logo/cs_prep.png';
-import movierecLogo from './assets/work_logo/movie_rec.png';
-import taskremLogo from './assets/work_logo/task_rem.png';
-import npmLogo from './assets/work_logo/npm.png';
-
 
 export const SkillsInfo = [
   {
@@ -93,8 +58,15 @@ export const SkillsInfo = [
 
   export const experiences = [
     {
+      id: 3,
+      role: "Business Analyst Intern, then Project Manager Intern (full-time)",
+      company: "IT Geeks (Shopify Plus agency)",
+      date: "Dec 2025 - Jun 2026",
+      desc: "Handled requirements and client communication for nine US engagements. Reconciled product and order data between NetSuite and Salsify, mapped Shopify to NetSuite fields in Celigo, and ran user acceptance testing before sign-off.",
+      skills: ["Shopify Plus", "NetSuite", "Celigo", "Salsify", "Requirements", "UAT"],
+    },
+    {
       id: 0,
-      img: agcLogo,
       role: "IT Intern",
       company: "Bharat Sanchar Nigam Limited (BSNL)",
       date: "May 2025 - July 2025",
@@ -112,7 +84,6 @@ export const SkillsInfo = [
     },
     {
       id: 1,
-      img: webverseLogo,
       role: "Digital Marketing Manager (Internship)",
       company: "Oceans Fay",
       date: "August 2022 - September 2022",
@@ -128,7 +99,6 @@ export const SkillsInfo = [
     },
     {
       id: 2,
-      img: newtonschoolLogo,
       role: "Marketing Manager (Part-Time)",
       company: "Maple Ridge Institute",
       date: "March 2024 - May 2024",
@@ -143,95 +113,69 @@ export const SkillsInfo = [
     },
   ];
   
-  export const education = [
-    {
-      id: 0,
-      img: glaLogo,
-      school: "Shri G.S. Institute of Technology & Science (SGSITS), Indore",
-      date: "2022 - 2026",
-      grade: "6.20 CGPA",
-      desc: "Currently pursuing B.Tech in Information Technology from SGSITS, Indore under RGPV University. Gaining comprehensive knowledge in programming, data structures, algorithms, web development, database management, and software engineering. Actively participating in technical events, workshops, and projects that enhance practical skills in full-stack development, data analytics, and cloud technologies.",
-      degree: "Bachelor of Technology - B.Tech (Information Technology)",
-    },
-    {
-      id: 1,
-      img: bsaLogo,
-      school: "Joy Senior Secondary School, Vijay Nagar, Jabalpur",
-      date: "2021",
-      grade: "90.8%",
-      desc: "Completed Class 12th education under CBSE board with excellent academic performance. Studied Physics, Chemistry, Mathematics, and Computer Science, building a strong foundation for engineering studies. Achieved outstanding results that paved the way for admission into a prestigious engineering institute.",
-      degree: "CBSE Class XII - PCM with Computer Science",
-    },
-    {
-      id: 2,
-      img: vpsLogo,
-      school: "Joy Senior Secondary School, Vijay Nagar, Jabalpur",
-      date: "2019",
-      grade: "91.8%",
-      desc: "Completed Class 10th education under CBSE board with exceptional academic performance. Studied comprehensive curriculum including Science, Mathematics, and Computer Applications, demonstrating strong analytical and problem-solving abilities from an early age.",
-      degree: "CBSE Class X - Science with Computer Application",
-    },
-  ];
-  
-  export const projects = [
-    {
-      id: 0,
-      title: "Indore Esports Community Website",
-      description:
-        "A comprehensive responsive website for the Indore gaming community featuring tournament listings, leaderboards, team profiles, and integrated gaming news API. Built to connect local gamers and provide a platform for competitive esports events with real-time updates and community engagement features.",
-      image: githubdetLogo,
-      tags: ["HTML", "CSS", "JavaScript", "Bootstrap", "REST API"],
-      github: "https://github.com/srijan1419/indore-esports-community",
-      webapp: "https://indore-esports.netlify.app/",
-    },
-    {
-      id: 1,
-      title: "Deloitte Data Analyst Job Simulation",
-      description:
-        "Completed a comprehensive data analyst simulation through Forage, involving data cleaning, transformation, and analysis. Created interactive dashboards and detailed reports with actionable insights for business decision-making. Demonstrated proficiency in data visualization and statistical analysis techniques.",
-      image: csprepLogo,
-      tags: ["Data Analysis", "Excel", "Tableau", "Data Cleaning", "Dashboards"],
-      github: "https://github.com/srijan1419/deloitte-data-simulation",
-      webapp: "https://forage.com/virtual-internships/prototype/YPWCiGNTkr6QxcpEu/Data-Analytics",
-    },
-    {
-      id: 2,
-      title: "Deloitte Cyber Job Simulation",
-      description:
-        "Participated in a cybersecurity simulation focusing on threat detection and incident response. Analyzed security logs, identified suspicious behavior patterns, and developed comprehensive incident response measures. Enhanced understanding of cybersecurity principles and practical threat analysis.",
-      image: movierecLogo,
-      tags: ["Cybersecurity", "Log Analysis", "Incident Response", "Threat Detection"],
-      github: "https://github.com/srijan1419/deloitte-cyber-simulation",
-      webapp: "https://forage.com/virtual-internships/prototype/gf2aJbE7dBPDRJaYL/Cyber-Security",
-    },
-    {
-      id: 3,
-      title: "Portfolio Website",
-      description:
-        "A modern, responsive portfolio website showcasing my projects, skills, and professional experience. Built with React.js and Tailwind CSS, featuring smooth animations, dark theme design, and optimized performance. Includes contact form integration and mobile-responsive design.",
-      image: npmLogo,
-      tags: ["React JS", "Tailwind CSS", "JavaScript", "Responsive Design"],
-      github: "https://github.com/srijan1419/portfolio",
-      webapp: "https://srijan-singh.netlify.app/",
-    },
-    {
-      id: 4,
-      title: "Java Programming Projects",
-      description:
-        "Collection of Java programming projects demonstrating OOP concepts, data structures, and algorithms. Includes implementations of various design patterns, sorting algorithms, and problem-solving techniques. Achieved 4⭐ rating on HackerRank through consistent practice and optimization.",
-      image: taskremLogo,
-      tags: ["Java", "OOP", "Data Structures", "Algorithms"],
-      github: "https://github.com/srijan1419/java-projects",
-      webapp: "https://hackerrank.com/srijan1419",
-    },
-    {
-      id: 5,
-      title: "Python Data Analysis Projects",
-      description:
-        "Various Python projects focusing on data analysis, automation, and problem-solving. Includes data manipulation scripts, web scraping tools, and analytical solutions. Demonstrates proficiency in Python libraries and achieved 3⭐ rating on HackerRank.",
-      image: githubdetLogo,
-      tags: ["Python", "Data Analysis", "Pandas", "NumPy", "Automation"],
-      github: "https://github.com/srijan1419/python-projects",
-      webapp: "https://hackerrank.com/srijan1419",
-    },
-  ];
+
+export const education = [
+  {
+    id: 0,
+    school: "Shri G.S. Institute of Technology & Science (SGSITS), Indore",
+    date: "2022 - 2026",
+    grade: "6.53 CGPA",
+    desc: "Graduated 2026 with a B.Tech in Information Technology (RGPV University).",
+    degree: "Bachelor of Technology - B.Tech (Information Technology)",
+  },
+  {
+    id: 1,
+    school: "Joy Senior Secondary School, Vijay Nagar, Jabalpur",
+    date: "2021",
+    grade: "90.8%",
+    desc: "CBSE Class XII, Physics, Chemistry, Mathematics and Computer Science.",
+    degree: "CBSE Class XII - PCM with Computer Science",
+  },
+  {
+    id: 2,
+    school: "Joy Senior Secondary School, Vijay Nagar, Jabalpur",
+    date: "2019",
+    grade: "91.8%",
+    desc: "CBSE Class X, Science, Mathematics and Computer Applications.",
+    degree: "CBSE Class X - Science with Computer Application",
+  },
+];
+
+export const certifications = [
+  "Deloitte Cyber Job Simulation (Forage job simulation, Aug 2025)",
+];
+
+export const projects = [
+  {
+    id: 0,
+    title: "Hunterrr",
+    description:
+      "Finds remote, entry-level jobs that someone in India can actually take, and explains why each one is on the list. Collects postings from company job boards on a schedule into PostgreSQL, and checks its own accuracy against hand-labelled postings in CI. AI-assisted: built with Claude Code, and I review what it produces. The live app is invite-only.",
+    tags: ["Python", "PostgreSQL", "GitHub Actions", "Next.js"],
+    github: "https://github.com/Srijan1419/hunterrr",
+  },
+  {
+    id: 1,
+    title: "Student Attendance (college project)",
+    description:
+      "College project: a serverless check-in and daily report API with two simple web pages. No authentication yet.",
+    tags: ["Java", "AWS Lambda", "DynamoDB"],
+    github: "https://github.com/Srijan1419/CC-Student-Attendance",
+  },
+  {
+    id: 2,
+    title: "Vardhman Pharma website (unpaid design concept)",
+    description:
+      "Unpaid design concept for a pharma wholesaler's website. Sample content, not a live business site.",
+    tags: ["React", "Vite"],
+    github: "https://github.com/Srijan1419/vardhman-pharma-website",
+  },
+  {
+    id: 3,
+    title: "Indore Esports (college project)",
+    description:
+      "College project: a front-end esports community site with sample data. No backend.",
+    tags: ["HTML", "CSS", "JavaScript", "Bootstrap"],
+    github: "https://github.com/Srijan1419/Indore-Esports-",
+  },
+];
