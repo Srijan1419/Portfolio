@@ -1,108 +1,61 @@
-# 🚀 Srijan Singh - Personal Portfolio
+# Srijan Singh: portfolio site
 
-A modern, responsive personal portfolio website built with **React.js**, **Vite**, and **Tailwind CSS**. This portfolio showcases my skills as an aspiring Software Engineer, full-stack developer, and IT student with a clean, professional design and smooth animations.
+A single-page personal portfolio for Srijan Singh, a B.Tech IT graduate (2026) in Bengaluru. It lists experience, projects, education, skills and contact details.
 
-## 🌟 Live Demo
+Live site: https://portfolio-tau-eight-vi9n3srypi.vercel.app
 
-🔗 **[View Live Portfolio](https://portfolio-tau-eight-vi9n3srypi.vercel.app)**
+The site began as a third-party portfolio template. I rewrote the content, removed other people's logos and links, and fixed the code so it lints and builds.
 
-## 🛠️ Tech Stack
+## What is on the page
 
-- ⚛️ **React 18** - Modern React with hooks
-- ⚡ **Vite** - Lightning-fast build tool
-- 🎨 **Tailwind CSS** - Utility-first CSS framework
-- 🎦 **Animations**: react-typing-effect, react-parallax-tilt
-- 📧 **EmailJS** - Contact form functionality
-- 🔔 **React Toastify** - Elegant notifications
+About (with a resume download), Skills, Experience, Projects, Education and certifications, and Contact. The projects are links to GitHub repositories; none has a live demo link.
 
-## ✨ Features
+## Tech
 
-- 📱 **Fully Responsive** - Optimized for all devices
-- 🎨 **Modern Design** - Clean, professional dark theme
-- 🎦 **Smooth Animations** - Typing effects, 3D tilt, transitions
-- 📧 **Working Contact Form** - EmailJS integration
-- 🔙 **Back-to-Top Button** - Enhanced user experience
-- 📁 **Data-Driven** - Easy content management
-- ⚙️ **Professional Sections**:
-  - Hero/About with typing animation
-  - Skills showcase with categories
-  - Experience timeline
-  - Project portfolio
-  - Education timeline
-  - Contact form
+From `package.json`:
 
+- React 18 and Vite 6
+- Tailwind CSS 3
+- `@emailjs/browser` for the contact form
+- `react-toastify` for form messages
+- `react-typing-effect` and `react-parallax-tilt` for the About section effects
+- `react-icons` for icons
+- ESLint 9 for linting
 
-## 🚀 Getting Started
+`react-router-dom` is listed as a dependency but no code imports it.
 
-### Prerequisites
-- Node.js (v16 or higher)
-- npm or yarn package manager
+## Run it
 
-### 1. Clone the Repository
-
-```bash
-git clone https://github.com/Srijan1419/Portfolio.git
-cd Portfolio
-```
-
-### 2. Install Dependencies
+Needs Node.js 18 or later.
 
 ```bash
 npm install
+npm run dev       # development server, usually http://localhost:5173
+npm run lint
+npm run build     # output in dist/
+npm run preview   # serve the built site locally
 ```
 
-### 3. Start Development Server
+## Environment variables
 
-```bash
-npm run dev
-```
+The contact form uses EmailJS. Set these in a `.env` file (see `.env.example`), or in the Vercel project settings:
 
-### 4. Open Your Browser
-Navigate to `http://localhost:5173`
+- `VITE_EMAILJS_SERVICE_ID`
+- `VITE_EMAILJS_TEMPLATE_ID`
+- `VITE_EMAILJS_PUBLIC_KEY`
 
-### 5. Build for Production
+If any of the three is missing, the form is not shown. The page shows "Email me at srijan1419@gmail.com" with a mailto link instead. If all three are set but sending fails, the form shows an error message with the same email link. These values are built into the public JavaScript, so use an EmailJS public key and never a private one.
 
-```bash
-npm run build
-npm run preview  # Preview the build locally
-```
+## What works and what does not
 
-## 🎯 Customization
+- Works: all sections, the resume download, and the email fallback.
+- The contact form works only when the three variables are set and the EmailJS template accepts the fields `user_email`, `user_name`, `subject` and `message`.
+- No automated tests exist. Checks are `npm run lint` and `npm run build`.
 
-### 1. Personal Information
-Edit `src/constants.js` to update:
-- Skills and technologies
-- Work experience
-- Education details
-- Project information
+## Deployment
 
-### 2. Profile Image
-Replace `src/assets/profile2.jpg` with your profile picture
+The project is deployed on Vercel. `vercel.json` sets the Vite framework, the `npm run build` command and the `dist` output folder. The `deploy` scripts in `package.json` use the Vercel CLI.
 
-### 3. Resume/CV Link
-Update the resume link in `src/components/About/About.jsx`
+## Notes on lint
 
-### 4. Contact Form Setup
-Configure EmailJS in `src/components/Contact/Contact.jsx` with your credentials
-
-### 5. Logo Replacement
-Replace logos in respective asset folders:
-- Company logos: `src/assets/company_logo/`
-- Education logos: `src/assets/education_logo/`
-- Project images: `src/assets/work_logo/`
-
-## 📞 Contact
-
-**Srijan Singh**
-- 🌐 Portfolio: [portfolio-tau-eight-vi9n3srypi.vercel.app](https://portfolio-tau-eight-vi9n3srypi.vercel.app)
-- 📧 Email: [your.email@example.com]
-- 💼 LinkedIn: [linkedin.com/in/your-profile]
-- 🐈 GitHub: [@Srijan1419](https://github.com/Srijan1419)
-
----
-
-⭐ **If you found this project helpful, please consider giving it a star!**
-
----
-
-*Built with ❤️ by Srijan Singh*
+The ESLint config turns off `react/prop-types`. The components are plain JavaScript without PropTypes, and the only component it flagged was `BlurBlob` (two props, `position` and `size`, reported 6 times). No other rules were turned off.

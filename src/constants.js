@@ -56,63 +56,24 @@ export const SkillsInfo = [
   },
 ];
 
-  export const experiences = [
-    {
-      id: 3,
-      role: "Business Analyst Intern, then Project Manager Intern (full-time)",
-      company: "IT Geeks (Shopify Plus agency)",
-      date: "Dec 2025 - Jun 2026",
-      desc: "Handled requirements and client communication for nine US engagements. Reconciled product and order data between NetSuite and Salsify, mapped Shopify to NetSuite fields in Celigo, and ran user acceptance testing before sign-off.",
-      skills: ["Shopify Plus", "NetSuite", "Celigo", "Salsify", "Requirements", "UAT"],
-    },
-    {
-      id: 0,
-      role: "IT Intern",
-      company: "Bharat Sanchar Nigam Limited (BSNL)",
-      date: "May 2025 - July 2025",
-      desc: "Designed IP addressing and subnetting schemes using Wireshark. Built and maintained a departmental website with HTML5, CSS3, JavaScript, Bootstrap. Assisted in server management, updates, security checks, and performance monitoring. Gained hands-on experience in network configuration, troubleshooting, and web development.",
-      skills: [
-        "HTML5",
-        "CSS3",
-        "JavaScript",
-        "Bootstrap",
-        "Wireshark",
-        "Network Configuration",
-        "Server Management",
-        "Web Development",
-      ],
-    },
-    {
-      id: 1,
-      role: "Digital Marketing Manager (Internship)",
-      company: "Oceans Fay",
-      date: "August 2022 - September 2022",
-      desc: "Executed digital marketing strategies, managed content creation, web design, and social media campaigns. Developed marketing materials and maintained online presence to enhance brand visibility and engagement.",
-      skills: [
-        "Digital Marketing",
-        "Content Management",
-        "Web Design",
-        "Social Media",
-        "HTML",
-        "CSS",
-      ],
-    },
-    {
-      id: 2,
-      role: "Marketing Manager (Part-Time)",
-      company: "Maple Ridge Institute",
-      date: "March 2024 - May 2024",
-      desc: "Led strategic marketing campaigns and operations management. Coordinated marketing initiatives, analyzed campaign performance, and implemented strategies to improve brand awareness and customer acquisition.",
-      skills: [
-        "Strategic Marketing",
-        "Operations Management",
-        "Campaign Management",
-        "Analytics",
-        "Brand Management",
-      ],
-    },
-  ];
-  
+export const experiences = [
+  {
+    id: 0,
+    role: "Business Analyst Intern, then Project Manager Intern (full-time)",
+    company: "IT Geeks (Shopify Plus agency)",
+    date: "Dec 2025 - Jun 2026",
+    desc: "Handled requirements and client communication for nine US engagements. Reconciled product and order data between NetSuite and Salsify, mapped Shopify to NetSuite fields in Celigo, and ran user acceptance testing before sign-off.",
+    skills: ["Shopify Plus", "NetSuite", "Celigo", "Salsify", "Requirements", "UAT"],
+  },
+  {
+    id: 1,
+    role: "Networking Intern",
+    company: "Bharat Sanchar Nigam Limited (BSNL), Bengaluru",
+    date: "June 2024 - July 2024",
+    desc: "Hands-on networking work with Cisco Packet Tracer and Wireshark: IP addressing, subnetting, VLANs and firewall security.",
+    skills: ["Cisco Packet Tracer", "Wireshark", "Subnetting", "VLANs"],
+  },
+];
 
 export const education = [
   {
@@ -143,6 +104,7 @@ export const education = [
 
 export const certifications = [
   "Deloitte Cyber Job Simulation (Forage job simulation, Aug 2025)",
+  "Oracle Cloud Infrastructure 2025: Generative AI Professional, AI Foundations Associate, Foundations Associate",
 ];
 
 export const projects = [

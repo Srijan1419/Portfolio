@@ -1,4 +1,4 @@
-import { FaTwitter, FaLinkedin, FaInstagram } from "react-icons/fa";
+import { FaLinkedin } from "react-icons/fa";
 
 const Footer = () => {
   // Smooth scroll function
@@ -38,10 +38,7 @@ const Footer = () => {
         <div className="flex flex-wrap justify-center space-x-4 mt-6">
           {[
             { icon: <FaLinkedin />, link: "https://www.linkedin.com/in/srijan-singh-ss1419" },
-            { icon: <FaInstagram />, link: "https://www.instagram.com/srijan.singh" },
-            { icon: <FaTwitter />, link: "https://twitter.com/srijan_singh" },
-            
-          ].map((item, index) => (
+].map((item, index) => (
             <a
               key={index}
               href={item.link}

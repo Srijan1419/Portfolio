@@ -3,25 +3,44 @@ import emailjs from "@emailjs/browser";
 import { ToastContainer, toast } from "react-toastify";
 import "react-toastify/dist/ReactToastify.css";
 
+const EMAIL = "srijan1419@gmail.com";
+const EMAILJS = {
+  serviceId: import.meta.env.VITE_EMAILJS_SERVICE_ID,
+  templateId: import.meta.env.VITE_EMAILJS_TEMPLATE_ID,
+  publicKey: import.meta.env.VITE_EMAILJS_PUBLIC_KEY,
+};
+const emailConfigured = Boolean(
+  EMAILJS.serviceId && EMAILJS.templateId && EMAILJS.publicKey
+);
+
+const EmailLink = () => (
+  <>
+    Email me at{" "}
+    <a href={`mailto:${EMAIL}`} className="text-purple-400 underline">
+      {EMAIL}
+    </a>
+  </>
+);
+
 const Contact = () => {
   const form = useRef();
-  const [, setIsSent] = useState(false);
+  const [sendFailed, setSendFailed] = useState(false);
 
   const sendEmail = (e) => {
     e.preventDefault();
 
     emailjs
       .sendForm(
-        import.meta.env.VITE_EMAILJS_SERVICE_ID,
-        import.meta.env.VITE_EMAILJS_TEMPLATE_ID,
+        EMAILJS.serviceId,
+        EMAILJS.templateId,
         form.current,
-        import.meta.env.VITE_EMAILJS_PUBLIC_KEY
+        EMAILJS.publicKey
       )
       .then(
         () => {
-          setIsSent(true);
+          setSendFailed(false);
           form.current.reset(); // Reset form fields after sending
-          toast.success("Message sent successfully! ✅", {
+          toast.success("Message sent successfully!", {
             position: "top-right",
             autoClose: 3000,
             hideProgressBar: false,
@@ -33,6 +52,7 @@ const Contact = () => {
         },
         (error) => {
           console.error("Error sending message:", error);
+          setSendFailed(true);
           toast.error("Failed to send message. Please try again.", {
             position: "top-right",
             autoClose: 3000,
@@ -66,9 +86,11 @@ const Contact = () => {
       {/* Contact Form */}
       <div className="mt-8 w-full max-w-md bg-[#0d081f] p-6 rounded-lg shadow-lg border border-gray-700">
         <h3 className="text-xl font-semibold text-white text-center">
-          Connect With Me <span className="ml-1">🚀</span>
+          Connect With Me
         </h3>
 
+        {emailConfigured ? (
+          <>
         <form ref={form} onSubmit={sendEmail} className="mt-4 flex flex-col space-y-4">
           <input
             type="email"
@@ -107,6 +129,17 @@ const Contact = () => {
             Send
           </button>
         </form>
+            {sendFailed && (
+              <p role="alert" className="mt-4 text-center text-red-300">
+                Failed to send message. <EmailLink />
+              </p>
+            )}
+          </>
+        ) : (
+          <p className="mt-4 text-center text-gray-300">
+            <EmailLink />
+          </p>
+        )}
       </div>
     </section>
   );

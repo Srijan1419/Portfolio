@@ -47,7 +47,7 @@ const About = () => {
           </p>
           {/* Resume Button */}
           <a
-            href="https://drive.google.com/file/d/YOUR_RESUME_FILE_ID/view"  // Replace YOUR_RESUME_FILE_ID with actual Google Drive file ID
+            href="/Srijan_Singh_Resume.pdf"
             target="_blank"
             rel="noopener noreferrer"
             className="inline-flex items-center text-white py-3 px-8 rounded-full mt-5 text-lg font-bold transition duration-300 transform hover:scale-105 hover:shadow-lg"
